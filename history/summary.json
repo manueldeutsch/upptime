@@ -4,16 +4,16 @@
     "url": "https://www.datenwerkbank.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.datenwerkbank.de.ico",
     "slug": "datenwerkbank",
-    "status": "down",
-    "uptime": "99.76%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.00%",
+    "status": "up",
+    "uptime": "99.73%",
+    "uptimeDay": "42.89%",
+    "uptimeWeek": "91.84%",
+    "uptimeMonth": "98.12%",
+    "uptimeYear": "98.84%",
     "time": 1132,
-    "timeDay": 844,
-    "timeWeek": 966,
-    "timeMonth": 1122,
+    "timeDay": 851,
+    "timeWeek": 953,
+    "timeMonth": 1105,
     "timeYear": 1096,
     "dailyMinutesDown": {
       "2026-03-04": 33,
@@ -62,7 +62,8 @@
       "2026-09-24": 232,
       "2026-10-21": 225,
       "2026-10-22": 62,
-      "2026-11-30": 1
+      "2026-12-01": 105,
+      "2026-11-30": 717
     }
   },
   {
@@ -70,16 +71,16 @@
     "url": "https://www.manuel-deutsch.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.manuel-deutsch.de.ico",
     "slug": "manuel-deutsch",
-    "status": "down",
-    "uptime": "99.55%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.08%",
+    "status": "up",
+    "uptime": "99.48%",
+    "uptimeDay": "42.91%",
+    "uptimeWeek": "91.84%",
+    "uptimeMonth": "98.12%",
+    "uptimeYear": "98.92%",
     "time": 1501,
-    "timeDay": 922,
-    "timeWeek": 1102,
-    "timeMonth": 1487,
+    "timeDay": 825,
+    "timeWeek": 1056,
+    "timeMonth": 1449,
     "timeYear": 1491,
     "dailyMinutesDown": {
       "2026-03-04": 32,
@@ -128,7 +129,8 @@
       "2026-09-24": 227,
       "2026-10-21": 215,
       "2026-10-22": 62,
-      "2026-11-30": 1
+      "2026-12-01": 106,
+      "2026-11-30": 717
     }
   },
   {
@@ -145,8 +147,8 @@
     "time": 948,
     "timeDay": 794,
     "timeWeek": 973,
-    "timeMonth": 965,
-    "timeYear": 959,
+    "timeMonth": 955,
+    "timeYear": 960,
     "dailyMinutesDown": {
       "2026-03-01": 18,
       "2026-03-02": 22,
@@ -211,7 +213,7 @@
     "time": 1039,
     "timeDay": 786,
     "timeWeek": 838,
-    "timeMonth": 1001,
+    "timeMonth": 991,
     "timeYear": 1021,
     "dailyMinutesDown": {
       "2026-02-11": 31,
@@ -232,8 +234,8 @@
     "time": 1286,
     "timeDay": 769,
     "timeWeek": 941,
-    "timeMonth": 1182,
-    "timeYear": 1322,
+    "timeMonth": 1183,
+    "timeYear": 1320,
     "dailyMinutesDown": {
       "2026-05-21": 38,
       "2026-05-22": 83,
@@ -295,7 +297,7 @@
     "time": 691,
     "timeDay": 499,
     "timeWeek": 578,
-    "timeMonth": 847,
+    "timeMonth": 859,
     "timeYear": 691,
     "dailyMinutesDown": {
       "2026-08-10": 80
@@ -315,7 +317,7 @@
     "time": 1995,
     "timeDay": 843,
     "timeWeek": 1528,
-    "timeMonth": 1496,
+    "timeMonth": 1520,
     "timeYear": 1995,
     "dailyMinutesDown": {
       "2026-05-15": 60,
@@ -381,7 +383,7 @@
     "time": 1072,
     "timeDay": 1016,
     "timeWeek": 1056,
-    "timeMonth": 1165,
+    "timeMonth": 1136,
     "timeYear": 1072,
     "dailyMinutesDown": {
       "2026-04-17": 22,
@@ -417,17 +419,17 @@
     "url": "https://www.studiosodele.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.studiosodele.de.ico",
     "slug": "studio-sodele",
-    "status": "down",
-    "uptime": "99.25%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.25%",
-    "time": 1061,
-    "timeDay": 1048,
-    "timeWeek": 924,
-    "timeMonth": 1153,
-    "timeYear": 1061,
+    "status": "up",
+    "uptime": "99.01%",
+    "uptimeDay": "42.92%",
+    "uptimeWeek": "91.85%",
+    "uptimeMonth": "98.12%",
+    "uptimeYear": "99.01%",
+    "time": 1060,
+    "timeDay": 915,
+    "timeWeek": 906,
+    "timeMonth": 1139,
+    "timeYear": 1060,
     "dailyMinutesDown": {
       "2026-04-17": 22,
       "2026-04-18": 20,
@@ -455,7 +457,8 @@
       "2026-09-24": 223,
       "2026-10-21": 196,
       "2026-10-22": 62,
-      "2026-11-30": 1
+      "2026-12-01": 106,
+      "2026-11-30": 716
     }
   },
   {
@@ -464,15 +467,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.praxis-kranaster.de.ico",
     "slug": "praxis-kranaster",
     "status": "up",
-    "uptime": "98.59%",
+    "uptime": "98.60%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.59%",
+    "uptimeYear": "98.60%",
     "time": 1438,
     "timeDay": 1405,
     "timeWeek": 1024,
-    "timeMonth": 1089,
+    "timeMonth": 1079,
     "timeYear": 1438,
     "dailyMinutesDown": {
       "2026-09-17": 1117,
@@ -495,7 +498,7 @@
     "time": 1138,
     "timeDay": 966,
     "timeWeek": 943,
-    "timeMonth": 1143,
+    "timeMonth": 1133,
     "timeYear": 1138,
     "dailyMinutesDown": {
       "2026-10-21": 174
@@ -515,7 +518,7 @@
     "time": 1162,
     "timeDay": 865,
     "timeWeek": 1026,
-    "timeMonth": 1127,
+    "timeMonth": 1114,
     "timeYear": 1162,
     "dailyMinutesDown": {}
   },
@@ -533,7 +536,7 @@
     "time": 1235,
     "timeDay": 1000,
     "timeWeek": 1020,
-    "timeMonth": 1201,
+    "timeMonth": 1196,
     "timeYear": 1235,
     "dailyMinutesDown": {
       "2026-10-21": 370
@@ -553,7 +556,7 @@
     "time": 2196,
     "timeDay": 1264,
     "timeWeek": 1497,
-    "timeMonth": 1436,
+    "timeMonth": 1413,
     "timeYear": 2196,
     "dailyMinutesDown": {}
   }
