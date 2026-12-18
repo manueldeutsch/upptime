@@ -466,10 +466,10 @@
     "url": "https://www.praxis-kranaster.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.praxis-kranaster.de.ico",
     "slug": "praxis-kranaster",
-    "status": "up",
+    "status": "down",
     "uptime": "97.99%",
-    "uptimeDay": "80.67%",
-    "uptimeWeek": "85.94%",
+    "uptimeDay": "80.62%",
+    "uptimeWeek": "85.93%",
     "uptimeMonth": "96.76%",
     "uptimeYear": "97.99%",
     "time": 1412,
@@ -484,7 +484,7 @@
       "2026-10-22": 63,
       "2026-12-17": 806,
       "2026-12-16": 333,
-      "2026-12-18": 278
+      "2026-12-18": 279
     }
   },
   {
