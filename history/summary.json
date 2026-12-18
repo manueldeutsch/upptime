@@ -12,8 +12,8 @@
     "uptimeYear": "98.84%",
     "time": 1118,
     "timeDay": 968,
-    "timeWeek": 1104,
-    "timeMonth": 1156,
+    "timeWeek": 1137,
+    "timeMonth": 1143,
     "timeYear": 1091,
     "dailyMinutesDown": {
       "2026-03-04": 33,
@@ -79,9 +79,9 @@
     "uptimeYear": "98.92%",
     "time": 1466,
     "timeDay": 701,
-    "timeWeek": 991,
-    "timeMonth": 1168,
-    "timeYear": 1475,
+    "timeWeek": 997,
+    "timeMonth": 1149,
+    "timeYear": 1474,
     "dailyMinutesDown": {
       "2026-03-04": 32,
       "2026-03-05": 16,
@@ -146,9 +146,9 @@
     "uptimeYear": "99.20%",
     "time": 959,
     "timeDay": 817,
-    "timeWeek": 1493,
-    "timeMonth": 1136,
-    "timeYear": 965,
+    "timeWeek": 1593,
+    "timeMonth": 1137,
+    "timeYear": 964,
     "dailyMinutesDown": {
       "2026-03-01": 18,
       "2026-03-02": 22,
@@ -212,8 +212,8 @@
     "uptimeYear": "99.99%",
     "time": 1023,
     "timeDay": 775,
-    "timeWeek": 882,
-    "timeMonth": 995,
+    "timeWeek": 897,
+    "timeMonth": 984,
     "timeYear": 1021,
     "dailyMinutesDown": {
       "2026-02-11": 31,
@@ -233,8 +233,8 @@
     "uptimeYear": "98.92%",
     "time": 1287,
     "timeDay": 725,
-    "timeWeek": 913,
-    "timeMonth": 1073,
+    "timeWeek": 931,
+    "timeMonth": 1070,
     "timeYear": 1310,
     "dailyMinutesDown": {
       "2026-05-21": 38,
@@ -296,8 +296,8 @@
     "uptimeYear": "99.98%",
     "time": 692,
     "timeDay": 540,
-    "timeWeek": 682,
-    "timeMonth": 876,
+    "timeWeek": 704,
+    "timeMonth": 878,
     "timeYear": 692,
     "dailyMinutesDown": {
       "2026-08-10": 80
@@ -309,15 +309,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/kern-weine.de.ico",
     "slug": "kern",
     "status": "up",
-    "uptime": "98.28%",
+    "uptime": "98.29%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.28%",
+    "uptimeYear": "98.29%",
     "time": 1977,
     "timeDay": 750,
-    "timeWeek": 1427,
-    "timeMonth": 1563,
+    "timeWeek": 1413,
+    "timeMonth": 1579,
     "timeYear": 1977,
     "dailyMinutesDown": {
       "2026-05-15": 60,
@@ -382,7 +382,7 @@
     "uptimeYear": "99.30%",
     "time": 1075,
     "timeDay": 884,
-    "timeWeek": 1037,
+    "timeWeek": 1072,
     "timeMonth": 1136,
     "timeYear": 1075,
     "dailyMinutesDown": {
@@ -427,8 +427,8 @@
     "uptimeYear": "99.08%",
     "time": 1062,
     "timeDay": 951,
-    "timeWeek": 1020,
-    "timeMonth": 1085,
+    "timeWeek": 1059,
+    "timeMonth": 1084,
     "timeYear": 1062,
     "dailyMinutesDown": {
       "2026-04-17": 22,
@@ -466,16 +466,16 @@
     "url": "https://www.praxis-kranaster.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.praxis-kranaster.de.ico",
     "slug": "praxis-kranaster",
-    "status": "up",
-    "uptime": "98.14%",
-    "uptimeDay": "59.96%",
-    "uptimeWeek": "88.70%",
+    "status": "down",
+    "uptime": "98.15%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "88.69%",
     "uptimeMonth": "97.40%",
-    "uptimeYear": "98.14%",
+    "uptimeYear": "98.15%",
     "time": 1408,
-    "timeDay": 1736,
-    "timeWeek": 1331,
-    "timeMonth": 1155,
+    "timeDay": 1714,
+    "timeWeek": 1405,
+    "timeMonth": 1157,
     "timeYear": 1408,
     "dailyMinutesDown": {
       "2026-09-17": 1117,
@@ -483,7 +483,8 @@
       "2026-10-21": 186,
       "2026-10-22": 63,
       "2026-12-17": 806,
-      "2026-12-16": 333
+      "2026-12-16": 333,
+      "2026-12-18": 1
     }
   },
   {
@@ -499,8 +500,8 @@
     "uptimeYear": "99.88%",
     "time": 1126,
     "timeDay": 857,
-    "timeWeek": 1050,
-    "timeMonth": 1082,
+    "timeWeek": 1083,
+    "timeMonth": 1078,
     "timeYear": 1126,
     "dailyMinutesDown": {
       "2026-10-21": 174
@@ -519,8 +520,8 @@
     "uptimeYear": "100.00%",
     "time": 1148,
     "timeDay": 802,
-    "timeWeek": 1020,
-    "timeMonth": 1118,
+    "timeWeek": 1037,
+    "timeMonth": 1108,
     "timeYear": 1148,
     "dailyMinutesDown": {}
   },
@@ -537,8 +538,8 @@
     "uptimeYear": "99.67%",
     "time": 1227,
     "timeDay": 785,
-    "timeWeek": 1074,
-    "timeMonth": 1200,
+    "timeWeek": 1116,
+    "timeMonth": 1197,
     "timeYear": 1227,
     "dailyMinutesDown": {
       "2026-10-21": 370
@@ -557,8 +558,8 @@
     "uptimeYear": "99.78%",
     "time": 1980,
     "timeDay": 1046,
-    "timeWeek": 1302,
-    "timeMonth": 1504,
+    "timeWeek": 1349,
+    "timeMonth": 1490,
     "timeYear": 1980,
     "dailyMinutesDown": {
       "2026-12-05": 221
