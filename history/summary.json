@@ -461,9 +461,9 @@
     "slug": "studio-sodele",
     "status": "up",
     "uptime": "98.72%",
-    "uptimeDay": "99.08%",
-    "uptimeWeek": "90.57%",
-    "uptimeMonth": "96.51%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "90.70%",
+    "uptimeMonth": "96.54%",
     "uptimeYear": "98.72%",
     "time": 1068,
     "timeDay": 1318,
@@ -505,8 +505,7 @@
       "2026-12-26": 327,
       "2026-12-27": 363,
       "2026-12-31": 99,
-      "2026-12-30": 149,
-      "2027-01-01": 13
+      "2026-12-30": 149
     }
   },
   {
@@ -515,11 +514,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.praxis-kranaster.de.ico",
     "slug": "praxis-kranaster",
     "status": "up",
-    "uptime": "97.32%",
-    "uptimeDay": "99.42%",
-    "uptimeWeek": "90.76%",
-    "uptimeMonth": "92.94%",
-    "uptimeYear": "97.32%",
+    "uptime": "97.33%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "90.85%",
+    "uptimeMonth": "92.96%",
+    "uptimeYear": "97.33%",
     "time": 1379,
     "timeDay": 914,
     "timeWeek": 1057,
@@ -540,8 +539,7 @@
       "2026-12-26": 322,
       "2026-12-27": 358,
       "2026-12-31": 99,
-      "2026-12-30": 144,
-      "2027-01-01": 8
+      "2026-12-30": 144
     }
   },
   {
@@ -550,11 +548,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.ib-spieth.de.ico",
     "slug": "spieth",
     "status": "up",
-    "uptime": "98.99%",
-    "uptimeDay": "99.75%",
-    "uptimeWeek": "90.95%",
-    "uptimeMonth": "96.67%",
-    "uptimeYear": "98.99%",
+    "uptime": "99.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "90.99%",
+    "uptimeMonth": "96.68%",
+    "uptimeYear": "99.00%",
     "time": 1130,
     "timeDay": 1047,
     "timeWeek": 1155,
@@ -568,8 +566,7 @@
       "2026-12-26": 317,
       "2026-12-27": 353,
       "2026-12-31": 99,
-      "2026-12-30": 139,
-      "2027-01-01": 4
+      "2026-12-30": 139
     }
   },
   {
